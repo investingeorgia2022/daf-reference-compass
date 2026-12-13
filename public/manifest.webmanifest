@@ -1,0 +1,27 @@
+{
+  "id": "/",
+  "name": "Talmud Bavli 3D — თალმუდ ბაბლი",
+  "short_name": "Talmud Bavli",
+  "description": "ინტერაქტიული თალმუდ ბაბლი",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#14110E",
+  "theme_color": "#14110E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
